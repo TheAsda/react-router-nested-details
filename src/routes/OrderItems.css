@@ -1,0 +1,42 @@
+.order-items-container {
+  padding: 8px 0;
+}
+
+.order-items-empty {
+  padding: 24px;
+  color: var(--text);
+  font-style: italic;
+}
+
+.order-items-container table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.order-items-container th,
+.order-items-container td {
+  padding: 8px 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--border, #e5e4e7);
+}
+
+.order-items-container th {
+  font-weight: 600;
+  font-size: 0.8em;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-h, #08060d);
+}
+
+.order-items-container tfoot th,
+.order-items-container tfoot td {
+  font-weight: 600;
+  border-top: 2px solid var(--border, #e5e4e7);
+  border-bottom: none;
+  color: var(--text-h, #08060d);
+}
+
+.order-items-container td:last-child,
+.order-items-container th:last-child {
+  text-align: right;
+}

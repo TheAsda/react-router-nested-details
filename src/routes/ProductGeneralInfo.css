@@ -1,0 +1,15 @@
+.info-list {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 12px 24px;
+}
+
+.info-row dt {
+  font-weight: 600;
+  color: var(--text-h, #08060d);
+}
+
+.info-row dd {
+  margin: 0;
+  color: var(--text, #6b6375);
+}

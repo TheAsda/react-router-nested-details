@@ -1,0 +1,50 @@
+.orders-table-container {
+  padding: 16px 24px 24px;
+}
+
+.orders-empty {
+  padding: 24px;
+  color: var(--text);
+  font-style: italic;
+}
+
+.orders-table-container table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.orders-table-container th,
+.orders-table-container td {
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--border, #e5e4e7);
+}
+
+.orders-table-container th {
+  font-weight: 600;
+  font-size: 0.8em;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-h, #08060d);
+}
+
+.orders-table-container tr {
+  transition: background-color 150ms;
+  cursor: pointer;
+}
+
+.orders-table-container tr:hover td {
+  background-color: color-mix(in srgb, var(--accent, #6366f1) 8%, transparent);
+}
+
+.orders-table-container tr.order-row--active td {
+  background-color: color-mix(in srgb, var(--accent, #6366f1) 15%, transparent);
+  font-weight: 600;
+}
+
+/* Make the Link (renders as <a>) invisible in table layout so <tr> works properly */
+.order-row-link {
+  display: contents;
+  text-decoration: none;
+  color: inherit;
+}

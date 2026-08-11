@@ -1,0 +1,46 @@
+.products-table-container {
+  padding: 32px;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+th,
+td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--border, #e5e4e7);
+}
+
+th {
+  font-weight: 600;
+  font-size: 0.85em;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-h, #08060d);
+}
+
+tr {
+  transition: background-color 150ms;
+  cursor: pointer;
+}
+
+tr:hover td {
+  background-color: color-mix(in srgb, var(--accent, #6366f1) 8%, transparent);
+}
+
+tr.product-row--active td {
+  background-color: color-mix(in srgb, var(--accent, #6366f1) 15%, transparent);
+  font-weight: 600;
+}
+
+/* Make the Link (renders as <a>) invisible in table layout so <tr> works properly */
+.product-row-link {
+  display: contents;
+  text-decoration: none;
+  color: inherit;
+}

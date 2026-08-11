@@ -1,0 +1,9 @@
+.order-shipping {
+  padding: 8px 0;
+}
+
+.order-shipping-empty {
+  padding: 24px;
+  color: var(--text);
+  font-style: italic;
+}
