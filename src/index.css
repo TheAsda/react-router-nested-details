@@ -38,3 +38,23 @@ body {
 .entity-name:hover {
   text-decoration: underline;
 }
+
+.app-intro {
+  max-width: 70ch;
+  margin: 0 0 1.5rem;
+  padding: 0.9rem 1.1rem;
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent, #6366f1);
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--accent, #6366f1) 6%, var(--bg));
+  font-size: 0.85rem;
+  line-height: 1.55;
+}
+.app-intro a {
+  color: var(--accent, #6366f1);
+  font-weight: 600;
+  white-space: nowrap;
+}
+.app-intro a:hover {
+  text-decoration: underline;
+}
