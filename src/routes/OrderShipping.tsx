@@ -1,12 +1,9 @@
-import { useLocation } from "react-router"
+import { useParams } from "react-router"
 import { getOrder } from "../data/mock"
 import "./OrderShipping.css"
 
-export function OrderShipping({ depth }: { depth: number }) {
-  const { pathname } = useLocation()
-  const tail = pathname.replace(/^\/product\/[^/]+\/orders\//, "")
-  const parts = tail.split("/associated-order/")
-  const orderNumber = parts[depth - 1].split("/")[0]
+export function OrderShipping() {
+  const { orderNumber } = useParams()
   const order = orderNumber ? getOrder(orderNumber) : undefined
 
   if (!order) {

@@ -18,7 +18,6 @@ export function Tabs({ items }: TabsProps) {
         <NavLink
           key={item.to}
           to={item.to}
-          end
           data-testid={item.testId}
           className={({ isActive }) => `tab-link ${isActive ? "active" : ""}`}
         >
