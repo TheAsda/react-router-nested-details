@@ -18,7 +18,7 @@ export function OrderDrawerRoute() {
 
   const order = orderNumber ? getOrder(orderNumber) : undefined
   const myDepth = drawerCtx.depth
-  const myBasePath = `${drawerCtx.basePath}/${orderNumber}`
+  const myBasePath = `${drawerCtx.basePath}/order/${orderNumber}`
 
   return (
     <DrawerContext.Provider value={{ depth: myDepth + 1, basePath: myBasePath }}>

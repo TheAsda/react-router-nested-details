@@ -42,7 +42,7 @@ export function ProductOrders() {
                         ? "order-row--active"
                         : undefined
                     }
-                    onClick={() => navigate(`${myPath}/${order.orderNumber}`)}
+                    onClick={() => navigate(`${myPath}/order/${order.orderNumber}`)}
                   >
                     <td data-testid={`order-row-${order.orderNumber}`} className="entity-name">{order.orderNumber}</td>
                     <td>{order.customerName}</td>
@@ -56,7 +56,7 @@ export function ProductOrders() {
           </section>
         )}
         <Routes>
-          <Route path=":orderNumber/*" element={<OrderDrawerRoute />} />
+          <Route path="order/:orderNumber/*" element={<OrderDrawerRoute />} />
         </Routes>
       </CloseUrlContext.Provider>
     </DrawerContext.Provider>

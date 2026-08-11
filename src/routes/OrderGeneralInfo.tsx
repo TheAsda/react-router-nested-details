@@ -5,16 +5,6 @@ import { getOrder } from "../data/mock"
 import { OrderDrawerRoute } from "./OrderDrawerRoute"
 import "./OrderGeneralInfo.css"
 
-function AssociatedOrderRoute() {
-  const drawerCtx = useContext(DrawerContext)
-  const basePath = `${drawerCtx.basePath}/associated-order`
-  return (
-    <DrawerContext.Provider value={{ ...drawerCtx, basePath }}>
-      <OrderDrawerRoute />
-    </DrawerContext.Provider>
-  )
-}
-
 export function OrderGeneralInfo() {
   const { orderNumber } = useParams()
   const drawerCtx = useContext(DrawerContext)
@@ -54,7 +44,7 @@ export function OrderGeneralInfo() {
 
             {order.associatedOrderNumber && (
               <Link
-                to={`${myPath}/associated-order/${order.associatedOrderNumber}`}
+                to={`${myPath}/order/${order.associatedOrderNumber}`}
                 className="associated-order-link"
                 data-testid="associated-order-link"
               >
@@ -66,7 +56,7 @@ export function OrderGeneralInfo() {
           <p data-testid="order-general-info">Loading...</p>
         )}
         <Routes>
-          <Route path="associated-order/:orderNumber/*" element={<AssociatedOrderRoute />} />
+          <Route path="order/:orderNumber/*" element={<OrderDrawerRoute />} />
         </Routes>
       </CloseUrlContext.Provider>
     </DrawerContext.Provider>
